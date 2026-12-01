@@ -2,6 +2,8 @@
 
 CasimirBot is a Windows research workstation and environment harness for working with AI inside real software. Its desktop brings together scientific tools, evidence views, account and connection checkpoints, and governed links to external programs. A supported AI client can inspect an admitted capability, receive an observation, and request a bounded operation when the account, program owner, and connector allow it.
 
+[Watch Spike transfer items between two Minecraft chests (1:57)](https://youtu.be/C0kX91aOPHc). The recording starts at the Ask Codex request and ends with both chests checked in Minecraft. The edit shortens the waits before and after the transfer and shows Spike’s work continuously.
+
 The [website](https://casimirbot.com/) handles CasimirBot account identity and public release information. The [download page](https://casimirbot.com/download) is the source for the signed Windows installer and its current publisher and checksum. These desktop screenshots come from **R173, R176, and R177 isolated private developer builds**. They show dated test workflows; they are not evidence that the public installer exposes every panel or that every connection is ready.
 
 ![CasimirBot private R177 Home view with the four workspace paths](images/casimirbot-r177-home-2026-10-18.jpg)
