@@ -2,7 +2,13 @@
 
 CasimirBot is a Windows research workstation and environment harness for working with AI inside real software. Its desktop brings together scientific tools, evidence views, account and connection checkpoints, and governed links to external programs. A supported AI client can inspect an admitted capability, receive an observation, and request a bounded operation when the account, program owner, and connector allow it.
 
-[Watch Spike transfer items between two Minecraft chests (1:57)](https://youtu.be/C0kX91aOPHc). The recording starts at the Ask Codex request and ends with both chests checked in Minecraft. The edit shortens the waits before and after the transfer and shows Spike’s work continuously.
+[Watch Spike gather wood in Minecraft (1:23)](https://youtu.be/RJv8hQ5tvLQ) or [see an earlier chest transfer (1:57)](https://youtu.be/C0kX91aOPHc). Spike is a Minecraft companion. You describe the job, review what Spike may change and check the result in the world.
+
+### Concurrent reasoning and robotics
+
+A planner takes time to answer. A doorway can become blocked and clear again while it thinks. Keeping observations, movement and safety checks running independently lets a controller respond to changes as they happen.
+
+Spike uses one planner today. In the proposed design, an adviser could look ahead and a reviewer could challenge an assumption while the primary planner chooses the next step. Neither helper could move the character. A robot could use the same approach to stop for someone in an aisle while its planner considers another route. The videos show Minecraft. Physical robot safety would require separate validation.
 
 The [website](https://casimirbot.com/) handles CasimirBot account identity and public release information. The [download page](https://casimirbot.com/download) is the source for the signed Windows installer and its current publisher and checksum. These desktop screenshots come from **R173, R176, and R177 isolated private developer builds**. They show dated test workflows; they are not evidence that the public installer exposes every panel or that every connection is ready.
 
